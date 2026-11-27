@@ -2,11 +2,11 @@
 using namespace std;
 class student{
 string name;
-float cgpa;
+float *cgpa;
 public:
 student(string name,float c){
     this->name=name;
-    cgpa=c;
+    cgpa=new float(c);
 }
 student(student & o){
     name=o.name;
@@ -14,7 +14,7 @@ student(student & o){
 }
 void get(){
     cout<<name<<"  "<<endl;
-    cout<<cgpa<<" "<<endl;
+    cout<<*cgpa<<" "<<endl;
 }
 };
 int main(){
